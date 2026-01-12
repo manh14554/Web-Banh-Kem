@@ -1,0 +1,10 @@
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.AssemblyInfo.cs
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.RazorAssemblyInfo.cache
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.RazorAssemblyInfo.cs
+C:\Users\Admin\Downloads\test\BanhKem\DoAnLapTrinhWeb_QLyTiemBanh\DoAnLapTrinhWeb_QLyTiemBanh\obj\Debug\net8.0\DoAnLapTrinhWeb_QLyTiemBanh.sourcelink.json

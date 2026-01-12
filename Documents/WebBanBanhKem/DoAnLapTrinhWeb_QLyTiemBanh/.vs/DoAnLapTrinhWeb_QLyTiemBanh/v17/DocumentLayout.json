@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\services\\sentimentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:services\\sentimentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\services\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:services\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|c:\\users\\admin\\downloads\\test\\banhkem\\doanlaptrinhweb_qlytiembanh\\doanlaptrinhweb_qlytiembanh\\repositories\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AEC717-E585-4F10-81C8-4A41FA8A6942}|DoAnLapTrinhWeb_QLyTiemBanh.csproj|solutionrelative:repositories\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SentimentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Services\\SentimentService.cs",
+              "RelativeDocumentMoniker": "Services\\SentimentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Services\\SentimentService.cs*",
+              "RelativeToolTip": "Services\\SentimentService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:24:38.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "Services\\ReviewService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Services\\ReviewService.cs",
+              "RelativeToolTip": "Services\\ReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:21:08.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Services\\IReviewService.cs",
+              "RelativeDocumentMoniker": "Services\\IReviewService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Services\\IReviewService.cs",
+              "RelativeToolTip": "Services\\IReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:21:03.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Repositories\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ReviewRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Repositories\\ReviewRepository.cs",
+              "RelativeToolTip": "Repositories\\ReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:20:44.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Repositories\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IReviewRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Repositories\\IReviewRepository.cs",
+              "RelativeToolTip": "Repositories\\IReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:20:40.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:19:58.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\test\\BanhKem\\DoAnLapTrinhWeb_QLyTiemBanh\\DoAnLapTrinhWeb_QLyTiemBanh\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T13:24:55.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 42,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 685,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 959,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1522,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
